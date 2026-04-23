@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introdução</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+        p {
+            background-color: rgb(28, 189, 197);
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="./index.html">Página Inicial</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Introdução</h1>
+        <section id="explicação_do_css"><!--explicação do css-->
+            <h2>CSS</h2>
+            <p>CSS significa Cascading Style Sheets (Folhas de Estilo em Cascata). É uma linguagem de estilo utilizada para definir a apresentação e o visual de páginas web (cores, fontes, layout, espaçamento). Enquanto o HTML estrutura o conteúdo, o CSS aplica o design, separando a aparência da estrutura.</p>
+        </section>
+        <section><!--vai falar sobre os tipos do css-->
+            <h2>Tipos de CSS</h2>
+            <article><!--css inline-->
+               <h3>CSS inline</h3><!--Quando o css é aplicado dentro da propria tag. Usamos ele como atributo "style", tem prioridade!-->
+               <p style="background-color: blueviolet;">Quando o css é aplicado dentro da propria tag. Usamos ele como atributo "style", tem prioridade! </p>
+               <p style="background-color: rgb(219, 47, 76);">Minha cabeça vai explodir!!</p>
+            </article>
+            <article>
+                <h3 id="titulo_do_css_interno">CSS interno</h3>
+                <p class="paragrafoCss">é um método de estilização de páginas web onde o código CSS é inserido diretamente dentro do documento HTML, especificamente no cabeçalho, usando a tag </p>    
+            </article>
+            <article> 
+                <h3>CSS externo</h3>
+                <p>CSS externo é um método de estilização onde o código CSS é escrito em um arquivo separado com extensão .css e vinculado ao HTML através da tag link no head. É a melhor prática para desenvolvimento web, permitindo controlar o design de várias páginas com um único arquivo, facilitando a manutenção, organização e velocidade.</p>
+            </article>
+        </section>
+    </main>
+</body>
+</html> 

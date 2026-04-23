@@ -1,0 +1,16 @@
+h3 {
+    color:orangered;
+    background-color: bisque;
+}
+#titulo_do_css_interno {
+    background-color: darkmagenta;
+    color: bisque;
+}
+body {
+    background-color: rgb(224, 189, 102);
+}
+.paragrafoCss {
+    color: rgb(222, 183, 133);
+    background-color: rgb(194, 117, 90);
+    font-size: 100px;
+}
